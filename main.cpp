@@ -11,7 +11,18 @@ int main() {
     }
     string line;
     while (getline(inputFile, line)) {
-        cout << line << endl;
+        if (line.find("CREATE FILE") == 0) {
+            string fileName = line.substr(12);
+            fileName.erase(fileName.find(";"));
+            ofstream outputFile(fileName);
+            if (outputFile.is_open()) {
+                cout << "File created successfully: " << fileName << endl;
+                outputFile.close();
+            }
+            else {
+                cout << "Error: Cannot create file." << endl;
+            }
+        }
     }
     inputFile.close();
     return 0;
