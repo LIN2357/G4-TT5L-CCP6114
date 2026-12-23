@@ -77,6 +77,27 @@ int main() {
             }
         }
 
+        else if (line.find("PRINT") != string::npos) {
+            cout << "\nMarksheet: " << marksheetName << endl;
+            cout << "-";
+            for (int i = 0; i < columnNames.size(); i++) {
+                cout << "," << char('A' + i);
+            }
+            cout << endl;
+            cout << "0";
+            for (int i = 0; i < columnNames.size(); i++) {
+                cout << "," << columnNames[i];
+            }
+            cout << endl;
+            for (int i = 0; i < studentData.size(); i++) {
+                cout << i + 1;
+                for (int j = 0; j < studentData[i].size(); j++) {
+                    cout << "," << studentData[i][j];
+                }
+                cout << endl;
+            }
+        }
+
         else if (line.find("CREATE MARKSHEET") != string::npos) {
             string command = "CREATE MARKSHEET";
             size_t start = line.find(command) + command.length();
