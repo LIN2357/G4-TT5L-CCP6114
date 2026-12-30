@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1798598083 source:c:\users\user\g4-tt5l-ccp6114\main.cpp
+	<iostream>
+	<string>
+	<vector>
+	<sstream>
+	<cctype>
+	"markbook.h"
+	"marksheet.h"
+	"fileHandler.h"
+
+1798527080 c:\users\user\g4-tt5l-ccp6114\interpreter.h
+	<iostream>
+	<string>
+	<vector>
+	<sstream>
+	<cctype>
+	"markbook.h"
+	"marksheet.h"
+	"fileHandler.h"
+
+1798526974 c:\users\user\g4-tt5l-ccp6114\markbook.h
+	<string>
+
+1798526974 c:\users\user\g4-tt5l-ccp6114\marksheet.h
+	<iostream>
+	<fstream>
+	<vector>
+	<string>
+	<cctype>
+
+1798526974 c:\users\user\g4-tt5l-ccp6114\filehandler.h
+	<fstream>
+	<string>
+
