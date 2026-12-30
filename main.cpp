@@ -4,10 +4,10 @@
 // Lecture Class: TC2L
 // Tutorial Class: TT5L
 // Trimester: 2630
-// Member_1: 262UC2530B | Lim Shao Qi | shaoqilim123@gmail.com | 01115033731
-// Member_2: 262UC25359 | Ethan Lim Hao Weng | EMAIL | 0122107353
-// Member_3: 262UC2619Y | Goh Wei Hong | EMAIL | 0136572287
-// Member_4: 261UC26053 | Abdullah Muhammad Hissan | EMAIL | 01169305620
+// Member_1: 262UC2530B | Lim Shao Qi | LIM.SHAO.QI1@student.mmu.edu.my | 01115033731
+// Member_2: 262UC25359 | Ethan Lim Hao Weng | ETHAN.LIM.HAO1@student.mmu.edu.my | 0122107353
+// Member_3: 262UC2619Y | Goh Wei Hong | GOH.WEI.HONG2@student.mmu.edu.my | 0136572287
+// Member_4: 261UC26053 | Abdullah Muhammad Hissan | ABDULLAH.MUHAMMAD.HISSAN@student.mmu.edu.my | 01169305620
 // *********************************************************
 // Task Distribution
 // Member_1:Create markbook, create marksheet, insert, print
